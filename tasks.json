@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "ESTUDAR PYTHON",
+    "description": "TERMINAR O TASK MANAGER",
+    "priority": "ALTA",
+    "done": false
+  },
+  {
+    "id": 3,
+    "title": "Tratar bem meu mozinho",
+    "description": "tratar a mulher da minha vida do jeito que ela merece",
+    "priority": "Alta",
+    "done": false
+  },
+  {
+    "id": 4,
+    "title": "Dormir",
+    "description": "Dormir faz bem as vezes",
+    "priority": "Alta",
+    "done": false
+  }
+]
